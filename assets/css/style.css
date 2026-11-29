@@ -13,6 +13,28 @@
   color: var(--clr-black);
 }
 
+.btn {
+  background-color: var(--clr-primary);
+  width: fit-content;
+
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+
+  font-size: 14px;
+  color: var(--clr-white);
+  text-decoration: none;
+
+  transition: transform 150ms;
+}
+
+.btn:hover {
+  transform: scale(1.02);
+}
+
+.w-100 {
+  width: 100%;
+}
+
 /*Header*/
 
 header {
@@ -68,29 +90,6 @@ header nav a {
   background-repeat: no-repeat;
 background-size: 300px;
 }
-
-.btn {
-  background-color: var(--clr-primary);
-  width: fit-content;
-
-  padding: 0.75rem 1rem;
-  border-radius: 6px;
-
-  font-size: 14px;
-  color: var(--clr-white);
-  text-decoration: none;
-
-  transition: transform 150ms;
-}
-
-.btn:hover {
-  transform: scale(1.02);
-}
-
-.w-100 {
-  width: 100%;
-}
-
 
 .home-heading {
   display: flex;
