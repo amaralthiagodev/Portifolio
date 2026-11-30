@@ -14,6 +14,10 @@
 }
 
 .btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  
   background-color: var(--clr-primary);
   width: fit-content;
 
@@ -209,6 +213,15 @@ header nav a {
   gap: 20px;
 }
 
+.conhecimentos-list > li {
+  height: 72px;
+  width: 72px;
+}
+
+.conhecimentos-list > li > img {
+  width: 72px;
+}
+
 /* Contato */
 
 #contato {
@@ -231,8 +244,19 @@ header nav a {
 }
 
 #contato > ul > li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
   font-size: 18px;
   font-weight: 500;
+}
+
+.icon-wrapper {
+  display: flex;
+  justify-content: center;
+
+  width: 2rem;
 }
 
 #contato a {
