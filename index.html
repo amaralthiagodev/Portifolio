@@ -13,20 +13,21 @@
 
 </head>
 <body>
-    <header>
+    <div class="bg-dark">
 
-        <h1>Portifólio</h1>
-
+      <header>
+        <h1>Portfólio</h1>
         <nav>
-            <a href="#home">Home</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#conhecimentos">Conhecimentos</a>
-            <a href="#contato">Contato</a>
+          <a href="#home">Home</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#servicos">Conhecimentos</a>
+          <a href="#contato">Contato</a>
         </nav>
-
-    </header>
+      </header>
+      
+    </div>
 
     <main>
         <section id="home">
@@ -41,40 +42,90 @@
                 <i class="fa-brands fa-github fa-xl"></i>@ThiagoAmaral</a>
 
             </div>
+
+            <img
+            src="/assets/img/darth-full.png"
+            alt="Darth Vader com as mãos à frente com um círculo vermelho atrás"
+            />
+
         </section>
 
-        <section id="sobre">
-            <h2>Sobre</h2>
-
-            <img src="assets/img/foto-thiago.jpeg" alt="" />
-
-            <div class="sobre-content">
-                <p>
-                    Sou estudante de Sistemas de Informação na Universidade Federal de
-                    Itajubá (UNIFEI), interessado em tecnologia, programação e
-                    desenvolvimento de soluções. Gosto de aprender coisas novas,
-                    explorar diferentes ferramentas e transformar ideias em projetos
-                    práticos. Estou sempre buscando aprimorar meus conhecimentos
-                    e desenvolver minhas habilidades.
-                </p>
-
-                <p>
-                    Tenho interesse em desenvolvimento web, análise de dados e
-                    resolução de problemas. Busco experiências que contribuam para
-                    meu crescimento profissional e acadêmico, permitindo colocar
-                    em prática o que aprendo, enfrentar novos desafios e evoluir
-                    constantemente na área de tecnologia.
-                </p>
-            </div>
-
-            <div class="sobre-links">
-                <a class="btn w-100" href="https://www.linkedin.com/in/thiago-amaral-246a0a360" target="_blank">
-                <i class="fa-brands fa-linkedin fa-xl"></i>LinkedIn</a>
-                
-                <a class="btn w-100" href="https://github.com/amaralthiagodev" target="_blank">
-                <i class="fa-brands fa-github fa-xl"></i>GitHub</a>
-            </div>
-        </section>
+        <div class="bg-dark">
+            <section id="sobre">
+                <div class="mobile-sobre">
+                    <h2>Sobre</h2>
+                    <img
+                        src="/assets/img/foto-thiago.jpeg"
+                        alt="Foto de Thiago Amaral"
+                    />
+                    <div class="sobre-content">
+                        <p>
+                        Sou estudante de Sistemas de Informação na Universidade Federal de
+                        Itajubá (UNIFEI), interessado em tecnologia, programação e
+                        desenvolvimento de soluções. Gosto de aprender coisas novas,
+                        explorar diferentes ferramentas e transformar ideias em projetos
+                        práticos. Estou sempre buscando aprimorar meus conhecimentos
+                        e desenvolver minhas habilidades.
+                        </p>
+                        <p>
+                        Tenho interesse em desenvolvimento web, análise de dados e
+                        resolução de problemas. Busco experiências que contribuam para
+                        meu crescimento profissional e acadêmico, permitindo colocar
+                        em prática o que aprendo, enfrentar novos desafios e evoluir
+                        constantemente na área de tecnologia.
+                        </p>
+                    </div>
+                    <div class="sobre-links">
+                        <a class="btn w-100" href="https://www.linkedin.com/in/thiago-amaral-246a0a360" target="_blank">
+                        <i class="fa-brands fa-linkedin fa-xl"></i>
+                        LinkedIn
+                        </a>
+                        <a class="btn w-100" href="https://github.com/amaralthiagodev" target="_blank">
+                        <i class="fa-brands fa-github fa-xl"></i>
+                        GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="desktop-sobre">
+                    <div class="sobre-left">
+                        <img
+                        src="/assets/img/foto-thiago.jpeg"
+                        alt="Foto de Thiago Amaral"
+                        />
+                        <div class="sobre-links">
+                        <a class="btn w-100" href="https://www.linkedin.com/in/thiago-amaral-246a0a360" target="_blank">
+                            <i class="fa-brands fa-linkedin fa-xl"></i>
+                            LinkedIn
+                        </a>
+                        <a class="btn w-100" href="https://github.com/amaralthiagodev" target="_blank">
+                            <i class="fa-brands fa-github fa-xl"></i>
+                            GitHub
+                        </a>
+                        </div>
+                    </div>
+                    <div class="sobre-right">
+                        <h2>Sobre</h2>
+                        <div class="sobre-content">
+                            <p>
+                                Sou estudante de Sistemas de Informação na Universidade Federal de
+                                Itajubá (UNIFEI), interessado em tecnologia, programação e
+                                desenvolvimento de soluções. Gosto de aprender coisas novas,
+                                explorar diferentes ferramentas e transformar ideias em projetos
+                                práticos. Estou sempre buscando aprimorar meus conhecimentos
+                                e desenvolver minhas habilidades.
+                            </p>
+                            <p>
+                                Tenho interesse em desenvolvimento web, análise de dados e
+                                resolução de problemas. Busco experiências que contribuam para
+                                meu crescimento profissional e acadêmico, permitindo colocar
+                                em prática o que aprendo, enfrentar novos desafios e evoluir
+                                constantemente na área de tecnologia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
 
         <section id="projetos">
             <h2>Projetos</h2>
@@ -128,38 +179,39 @@
             <i class="fa-brands fa-github fa-xl"></i>Repósitorios no GitHub</a>
 
         </section>
+        <div class="bg-dark">
+            <section id="servicos">
 
-        <section id="servicos">
+                <div class="servicos">
+                    <h2>Serviços</h2>
 
-            <div class="servicos">
-                <h2>Serviços</h2>
+                    <ul class="base-list servicos-list">
+                        <li>Web development</li>
+                        <li>Mobile App</li>
+                        <li>Web Design</li>
+                    </ul>
+                </div>
 
-                <ul class="base-list servicos-list">
-                    <li>Web development</li>
-                    <li>Mobile App</li>
-                    <li>Web Design</li>
-                </ul>
-            </div>
+                <div class="conhecimentos">
+                    <h2>Conhecimentos</h2>
 
-            <div class="conhecimentos">
-                <h2>Conhecimentos</h2>
+                    <ul class="base-list conhecimentos-list">
+                        <li><i class="fa-brands fa-html5 fa-4x"></i></li>
+                        <li><i class="fa-brands fa-css3-alt fa-4x"></i></li>
+                        <li><i class="fa-brands fa-square-js fa-4x"></i></li>
+                        <li><i class="fa-brands fa-figma fa-4x"></i></li>
+                        <li>
+                            <img
+                            src="/assets/img/icon-photoshop.svg"
+                            alt="Logotipo do Photoshop"
+                            />
+                        </li>
+                        <li><i class="fa-brands fa-git fa-4x"></i></li>
+                    </ul>
+                </div>
 
-                <ul class="base-list conhecimentos-list">
-                    <li><i class="fa-brands fa-html5 fa-4x"></i></li>
-                    <li><i class="fa-brands fa-css3-alt fa-4x"></i></li>
-                    <li><i class="fa-brands fa-square-js fa-4x"></i></li>
-                    <li><i class="fa-brands fa-figma fa-4x"></i></li>
-                    <li>
-                        <img
-                        src="/assets/img/icon-photoshop.svg"
-                        alt="Logotipo do Photoshop"
-                        />
-                    </li>
-                    <li><i class="fa-brands fa-git fa-4x"></i></li>
-                </ul>
-            </div>
-
-        </section>
+            </section>
+        </div>
 
         <section id="contato">
             <h2>Entre em contato!</h2>
